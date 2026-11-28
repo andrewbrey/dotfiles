@@ -112,7 +112,6 @@
 - Add [Speech Note](https://github.com/mkiol/dsnote) for voice transcription
 - Add [Carapace](https://carapace-sh.github.io/carapace-bin/carapace-bin.html) for more shell
   completions
-- Add [ouch](https://github.com/ouch-org/ouch) for better (de)compression utility
 - Add [obs-hotkey](https://github.com/DraconDev/obs-wayland-hotkey) for wayland compatible obs
   hotkey support
 - Add [helium browser](https://helium.computer/) for a de-googled chromium browser
