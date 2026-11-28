@@ -106,7 +106,6 @@
 - Add [IconLibrary](https://flathub.org/apps/org.gnome.design.IconLibrary) for an icon viewer of
   system icons
 - Add [glow](https://github.com/charmbracelet/glow) to have a terminal markdown renderer
-- Add [lazysql](https://github.com/jorgerojas26/lazysql) to have a terminal sqlite admin application
 - Add [oculante](https://github.com/woelper/oculante) to have a nice image viewer
 - Add [html-to-markdown](https://github.com/JohannesKaufmann/html-to-markdown) to have an html to
   markdown converter
