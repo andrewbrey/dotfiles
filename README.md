@@ -105,7 +105,6 @@
 - Add [Pastel](https://github.com/sharkdp/pastel) tool for manipulating color in the terminal
 - Add [IconLibrary](https://flathub.org/apps/org.gnome.design.IconLibrary) for an icon viewer of
   system icons
-- Add [Ulauncher](https://ulauncher.io/) to have an extensible launcher
 - Add [glow](https://github.com/charmbracelet/glow) to have a terminal markdown renderer
 - Add [lazysql](https://github.com/jorgerojas26/lazysql) to have a terminal sqlite admin application
 - Add [oculante](https://github.com/woelper/oculante) to have a nice image viewer
@@ -113,14 +112,11 @@
   markdown converter
 - Add [sniffnet](https://sniffnet.net/) to have a network traffic monitor written with iced
 - Add [Recorder](https://record.addy.ie/) as an installed webapp for simple screen recording
-- Add [Soar](https://github.com/pkgforge/soar) as a more capable replacement for `eget`
 - Add [Speech Note](https://github.com/mkiol/dsnote) for voice transcription
-- Add [Zellij](https://github.com/zellij-org/zellij) for a nicer terminal multiplexer
 - Add [Carapace](https://carapace-sh.github.io/carapace-bin/carapace-bin.html) for more shell
   completions
 - Add [Splash](https://github.com/joshi4/splash) for colorization of plaintext logs
 - Add [ouch](https://github.com/ouch-org/ouch) for better (de)compression utility
-- Add [emeraldian](https://github.com/iamrohithrnair/emeraldian) for terminal obsidian experience
 - Add [obs-hotkey](https://github.com/DraconDev/obs-wayland-hotkey) for wayland compatible obs
   hotkey support
 - Add [helium browser](https://helium.computer/) for a de-googled chromium browser
