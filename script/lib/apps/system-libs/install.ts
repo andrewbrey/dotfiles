@@ -33,6 +33,7 @@ const list = $.env.OS === "darwin" ? [] : [
 	"libwebkit2gtk-4.1-dev",
 	"lsb-release",
 	"lld",
+	"openssh-server",
 	"nsis",
 	// "qemu-system",
 	// "qemu",
