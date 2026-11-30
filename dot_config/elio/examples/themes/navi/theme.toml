@@ -1,0 +1,27 @@
+[palette]
+bg = "#02050c"
+chrome = "#070d16"
+chrome_alt = "#0b1220"
+panel = "#09101b"
+panel_alt = "#060b14"
+surface = "#10192a"
+elevated = "#152036"
+border = "#35506f"
+text = "#edf4ff"
+muted = "#8ea2bf"
+accent = "#7ec4ff"
+accent_soft = "#143657"
+accent_text = "#eaf5ff"
+selected_bg = "#204064"
+selected_border = "#95d3ff"
+selection_bar = "#ffb86c"
+yank_bar = "#57c957"
+cut_bar = "#e86060"
+progress_bar = "#7ec4ff"
+
+sidebar_active = "#1b3858"
+button_bg = "#0e1726"
+button_disabled_bg = "#08101b"
+path_bg = "#0c1320"
+
+

@@ -1,0 +1,897 @@
+[palette]
+bg = "#1a1b26"
+chrome = "#16161e"
+chrome_alt = "#11121a"
+panel = "#1f2335"
+panel_alt = "#16161e"
+surface = "#24283b"
+elevated = "#292e42"
+border = "#414868"
+text = "#c0caf5"
+muted = "#a9b1d6"
+accent = "#7aa2f7"
+accent_soft = "#24283b"
+accent_text = "#e0e8ff"
+selected_bg = "#283457"
+selected_border = "#7aa2f7"
+selection_bar = "#ff9e64"
+yank_bar = "#9ece6a"
+cut_bar = "#f7768e"
+progress_bar = "#7aa2f7"
+
+sidebar_active = "#24283b"
+button_bg = "#1a1b26"
+button_disabled_bg = "#16161e"
+path_bg = "#1f2335"
+
+[preview.code]
+fg = "#c0caf5"
+bg = "#16161e"
+selection_bg = "#283457"
+selection_fg = "#e0e8ff"
+caret = "#7aa2f7"
+line_highlight = "#1a1b26"
+line_number = "#565f89"
+comment = "#565f89"
+string = "#9ece6a"
+constant = "#ff9e64"
+keyword = "#bb9af7"
+function = "#7dcfff"
+type = "#e0af68"
+parameter = "#f5c2e7"
+tag = "#73daca"
+operator = "#2ac3de"
+macro = "#f7768e"
+invalid = "#db4b4b"
+
+[classes.directory]
+color = "#7aa2f7"
+
+[classes.code]
+color = "#7dcfff"
+
+[classes.config]
+color = "#bb9af7"
+
+[classes.document]
+color = "#9ece6a"
+
+[classes.license]
+color = "#e0af68"
+
+[classes.image]
+color = "#73daca"
+
+[classes.audio]
+color = "#ff9e64"
+
+[classes.video]
+color = "#f7768e"
+
+[classes.archive]
+color = "#ff9e64"
+
+[classes.font]
+color = "#9d7cd8"
+
+[classes.data]
+color = "#9ece6a"
+
+[classes.file]
+color = "#c0caf5"
+
+[directories."node_modules"]
+icon = "󰏗"
+color = "#7aa2f7"
+
+[directories."tests"]
+icon = "󰉋"
+color = "#7aa2f7"
+
+[directories."test"]
+icon = "󰉋"
+color = "#7aa2f7"
+
+[directories."__tests__"]
+icon = "󰉋"
+color = "#7aa2f7"
+
+[directories."scripts"]
+icon = "󰉋"
+color = "#7aa2f7"
+
+[directories."build"]
+icon = "󰉋"
+color = "#7aa2f7"
+
+[directories."dist"]
+icon = "󰉋"
+color = "#7aa2f7"
+
+[directories.".next"]
+icon = ""
+color = "#7aa2f7"
+
+[directories.".nuxt"]
+icon = "󱄆"
+color = "#7aa2f7"
+
+[directories.".svelte-kit"]
+icon = ""
+color = "#7aa2f7"
+
+[directories.".astro"]
+icon = ""
+color = "#7aa2f7"
+
+[directories."public"]
+icon = "󰉋"
+color = "#7aa2f7"
+
+[directories."Public"]
+icon = "󰉋"
+color = "#7aa2f7"
+
+[directories."publico"]
+icon = "󰉋"
+color = "#7aa2f7"
+
+[directories."Publico"]
+icon = "󰉋"
+color = "#7aa2f7"
+
+[directories."público"]
+icon = "󰉋"
+color = "#7aa2f7"
+
+[directories."Público"]
+icon = "󰉋"
+color = "#7aa2f7"
+
+[directories."pictures"]
+icon = "󰉏"
+color = "#73daca"
+
+[directories."Pictures"]
+icon = "󰉏"
+color = "#73daca"
+
+[directories."imagenes"]
+icon = "󰉏"
+color = "#73daca"
+
+[directories."Imagenes"]
+icon = "󰉏"
+color = "#73daca"
+
+[directories."imágenes"]
+icon = "󰉏"
+color = "#73daca"
+
+[directories."Imágenes"]
+icon = "󰉏"
+color = "#73daca"
+
+[directories."documents"]
+icon = "󰲃"
+color = "#9ece6a"
+
+[directories."Documents"]
+icon = "󰲃"
+color = "#9ece6a"
+
+[directories."documentos"]
+icon = "󰲃"
+color = "#9ece6a"
+
+[directories."Documentos"]
+icon = "󰲃"
+color = "#9ece6a"
+
+[directories."downloads"]
+icon = "󰉍"
+color = "#e0af68"
+
+[directories."Downloads"]
+icon = "󰉍"
+color = "#e0af68"
+
+[directories."descargas"]
+icon = "󰉍"
+color = "#e0af68"
+
+[directories."Descargas"]
+icon = "󰉍"
+color = "#e0af68"
+
+[directories."music"]
+icon = "󱍙"
+color = "#bb9af7"
+
+[directories."Music"]
+icon = "󱍙"
+color = "#bb9af7"
+
+[directories."musica"]
+icon = "󱍙"
+color = "#bb9af7"
+
+[directories."Musica"]
+icon = "󱍙"
+color = "#bb9af7"
+
+[directories."música"]
+icon = "󱍙"
+color = "#bb9af7"
+
+[directories."Música"]
+icon = "󱍙"
+color = "#bb9af7"
+
+[directories."videos"]
+icon = "󰕧"
+color = "#f7768e"
+
+[directories."Videos"]
+icon = "󰕧"
+color = "#f7768e"
+
+[directories."vídeos"]
+icon = "󰕧"
+color = "#f7768e"
+
+[directories."Vídeos"]
+icon = "󰕧"
+color = "#f7768e"
+
+[directories."desktop"]
+icon = "󰍹"
+color = "#9d7cd8"
+
+[directories."Desktop"]
+icon = "󰍹"
+color = "#9d7cd8"
+
+[directories."escritorio"]
+icon = "󰍹"
+color = "#9d7cd8"
+
+[directories."Escritorio"]
+icon = "󰍹"
+color = "#9d7cd8"
+
+[directories."assets"]
+icon = "󰉏"
+color = "#7aa2f7"
+
+[directories."coverage"]
+icon = "󰙨"
+color = "#7aa2f7"
+
+[directories."tmp"]
+icon = "󰪺"
+color = "#7aa2f7"
+
+[directories."temp"]
+icon = "󰪺"
+color = "#7aa2f7"
+
+[directories."out"]
+icon = "󰉋"
+color = "#7aa2f7"
+
+[directories."target"]
+icon = "󱧽"
+color = "#7aa2f7"
+
+[directories."bin"]
+icon = "󱁿"
+color = "#7aa2f7"
+
+[directories."lib"]
+icon = "󰉋"
+color = "#7aa2f7"
+
+[directories."vendor"]
+icon = "󰉋"
+color = "#7aa2f7"
+
+[directories."src"]
+icon = "󰉋"
+color = "#7aa2f7"
+
+[directories."config"]
+icon = "󱁿"
+color = "#7aa2f7"
+
+[directories."docs"]
+icon = "󱧷"
+color = "#7aa2f7"
+
+[extensions.toml]
+class = "config"
+icon = ""
+color = "#bb9af7"
+
+[extensions.yaml]
+class = "config"
+color = "#bb9af7"
+
+[extensions.yml]
+class = "config"
+color = "#bb9af7"
+
+[extensions.json]
+class = "config"
+icon = ""
+color = "#7aa2f7"
+
+[extensions.jsonc]
+class = "config"
+icon = ""
+color = "#7aa2f7"
+
+[extensions.json5]
+class = "config"
+icon = ""
+color = "#7aa2f7"
+
+[extensions.desktop]
+class = "config"
+icon = "󰍹"
+color = "#7aa2f7"
+
+[extensions.xcf]
+class = "image"
+icon = ""
+color = "#f7768e"
+
+[extensions.pdf]
+class = "document"
+icon = "󰈙"
+color = "#f7768e"
+
+[extensions.epub]
+class = "document"
+icon = "󱗖"
+color = "#e0af68"
+
+[extensions.cbz]
+class = "archive"
+icon = "󱗖"
+color = "#e0af68"
+
+[extensions.cbr]
+class = "archive"
+icon = "󱗖"
+color = "#e0af68"
+
+[extensions.ico]
+class = "image"
+icon = "󰋩"
+color = "#7dcfff"
+
+[extensions.iso]
+class = "archive"
+icon = "󰗮"
+color = "#9399b2"
+
+[extensions.lock]
+class = "data"
+icon = "󰈡"
+color = "#9ece6a"
+
+[extensions.rs]
+class = "code"
+icon = ""
+color = "#ff9e64"
+
+[extensions.ts]
+class = "code"
+icon = ""
+color = "#7aa2f7"
+
+[extensions.tsx]
+class = "code"
+icon = "󰜈"
+color = "#7dcfff"
+
+[extensions.js]
+class = "code"
+icon = ""
+color = "#e0af68"
+
+[extensions.jsx]
+class = "code"
+icon = "󰜈"
+color = "#ff9e64"
+
+[extensions.py]
+class = "code"
+icon = ""
+color = "#e0af68"
+
+[extensions.go]
+class = "code"
+icon = ""
+color = "#7dcfff"
+
+[extensions.sh]
+class = "code"
+icon = ""
+color = "#c0caf5"
+
+[extensions.bash]
+class = "code"
+icon = ""
+color = "#c0caf5"
+
+[extensions.zsh]
+class = "code"
+icon = ""
+color = "#c0caf5"
+
+[extensions.fish]
+class = "code"
+icon = ""
+color = "#c0caf5"
+
+[extensions.c]
+class = "code"
+icon = ""
+color = "#7aa2f7"
+
+[extensions.cpp]
+class = "code"
+icon = ""
+color = "#9d7cd8"
+
+[extensions.h]
+class = "code"
+icon = ""
+color = "#7aa2f7"
+
+[extensions.hpp]
+class = "code"
+icon = ""
+color = "#9d7cd8"
+
+[extensions.java]
+class = "code"
+icon = ""
+color = "#f7768e"
+
+[extensions.lua]
+class = "code"
+icon = ""
+color = "#7aa2f7"
+
+[extensions.php]
+class = "code"
+icon = ""
+color = "#bb9af7"
+
+[extensions.rb]
+class = "code"
+icon = ""
+color = "#f7768e"
+
+[extensions.swift]
+class = "code"
+icon = ""
+color = "#ff9e64"
+
+[extensions.kt]
+class = "code"
+icon = ""
+color = "#bb9af7"
+
+[extensions.vue]
+class = "code"
+icon = ""
+color = "#9ece6a"
+
+[extensions.svelte]
+class = "code"
+icon = ""
+color = "#ff9e64"
+
+[extensions.astro]
+class = "code"
+icon = ""
+color = "#9d7cd8"
+
+[extensions.html]
+class = "code"
+icon = ""
+color = "#f7768e"
+
+[extensions.htm]
+class = "code"
+icon = ""
+color = "#f7768e"
+
+[extensions.xml]
+class = "code"
+icon = "󰗀"
+color = "#bb9af7"
+
+[extensions.xsd]
+class = "code"
+icon = "󰗀"
+color = "#bb9af7"
+
+[extensions.xsl]
+class = "code"
+icon = "󰗀"
+color = "#bb9af7"
+
+[extensions.xslt]
+class = "code"
+icon = "󰗀"
+color = "#bb9af7"
+
+[extensions.css]
+class = "code"
+icon = ""
+color = "#73daca"
+
+[extensions.scss]
+class = "code"
+icon = ""
+color = "#f5c2e7"
+
+[extensions.md]
+class = "document"
+icon = ""
+color = "#e0af68"
+
+[extensions.markdown]
+class = "document"
+icon = ""
+color = "#e0af68"
+
+[extensions.mdown]
+class = "document"
+icon = ""
+color = "#e0af68"
+
+[extensions.mkd]
+class = "document"
+icon = ""
+color = "#e0af68"
+
+[extensions.mdx]
+class = "document"
+icon = ""
+color = "#e0af68"
+
+[extensions.qmd]
+class = "document"
+icon = ""
+color = "#e0af68"
+
+[extensions.txt]
+class = "document"
+icon = ""
+color = "#bac2de"
+
+[extensions.sql]
+class = "data"
+icon = ""
+color = "#9ece6a"
+
+[extensions.nix]
+class = "config"
+icon = ""
+color = "#7aa2f7"
+
+[extensions.dart]
+class = "code"
+icon = ""
+color = "#7dcfff"
+
+[extensions.zig]
+class = "code"
+icon = ""
+color = "#e0af68"
+
+[extensions.log]
+class = "document"
+icon = ""
+color = "#9399b2"
+
+[extensions.srt]
+class = "document"
+icon = "󰨖"
+color = "#9d7cd8"
+
+[extensions.vtt]
+class = "document"
+icon = "󰨖"
+color = "#9d7cd8"
+
+[extensions.ass]
+class = "document"
+icon = "󰨖"
+color = "#9d7cd8"
+
+[extensions.ssa]
+class = "document"
+icon = "󰨖"
+color = "#9d7cd8"
+
+[extensions.ttml]
+class = "document"
+icon = "󰨖"
+color = "#9d7cd8"
+
+[extensions.sbv]
+class = "document"
+icon = "󰨖"
+color = "#9d7cd8"
+
+[extensions.smi]
+class = "document"
+icon = "󰨖"
+color = "#9d7cd8"
+
+[files."Cargo.lock"]
+class = "data"
+icon = "󰈡"
+color = "#9ece6a"
+
+[files."package.json"]
+class = "config"
+icon = "󰏗"
+color = "#7aa2f7"
+
+[files."package-lock.json"]
+class = "data"
+icon = "󰈡"
+color = "#9ece6a"
+
+[files."tsconfig.json"]
+class = "config"
+icon = ""
+color = "#7aa2f7"
+
+[files."Dockerfile"]
+class = "config"
+icon = "󰡨"
+color = "#7dcfff"
+
+[files."compose.yml"]
+class = "config"
+icon = "󰡨"
+color = "#73daca"
+
+[files."compose.yaml"]
+class = "config"
+icon = "󰡨"
+color = "#73daca"
+
+[files."docker-compose.yml"]
+class = "config"
+icon = "󰡨"
+color = "#73daca"
+
+[files."docker-compose.yaml"]
+class = "config"
+icon = "󰡨"
+color = "#73daca"
+
+[files."README.md"]
+class = "document"
+icon = ""
+color = "#e0af68"
+
+[files."AUTHORS"]
+class = "document"
+icon = "󰭘"
+color = "#9d7cd8"
+
+[files."AUTHORS.md"]
+class = "document"
+icon = "󰭘"
+color = "#9d7cd8"
+
+[files."AUTHORS.txt"]
+class = "document"
+icon = "󰭘"
+color = "#9d7cd8"
+
+[files."CONTRIBUTORS"]
+class = "document"
+icon = "󰭘"
+color = "#9d7cd8"
+
+[files."CONTRIBUTORS.md"]
+class = "document"
+icon = "󰭘"
+color = "#9d7cd8"
+
+[files."Kyuafile"]
+class = "config"
+icon = ""
+color = "#7aa2f7"
+
+[files.".gitignore"]
+class = "config"
+icon = "󰊢"
+color = "#bb9af7"
+
+[files.".gitkeep"]
+class = "config"
+icon = "󰊢"
+color = "#bb9af7"
+
+[files.".env"]
+class = "config"
+icon = "󰒓"
+color = "#9ece6a"
+
+[files.".npmrc"]
+class = "config"
+icon = ""
+color = "#f7768e"
+
+[files.".yarnrc.yml"]
+class = "config"
+icon = ""
+color = "#73daca"
+
+[files."pnpm-lock.yaml"]
+class = "data"
+icon = "󰈡"
+color = "#ff9e64"
+
+[files."yarn.lock"]
+class = "data"
+icon = "󰈡"
+color = "#73daca"
+
+[files."bun.lock"]
+class = "data"
+icon = "󰈡"
+color = "#e0af68"
+
+[files."bun.lockb"]
+class = "data"
+icon = "󰈡"
+color = "#e0af68"
+
+[files."pnpm-workspace.yaml"]
+class = "config"
+icon = ""
+color = "#ff9e64"
+
+[files."biome.json"]
+class = "config"
+icon = "󰏗"
+color = "#7dcfff"
+
+[files."turbo.json"]
+class = "config"
+icon = "󰐷"
+color = "#bac2de"
+
+[files."deno.json"]
+class = "config"
+icon = ""
+color = "#9ece6a"
+
+[files."deno.jsonc"]
+class = "config"
+icon = ""
+color = "#9ece6a"
+
+[files."poetry.lock"]
+class = "data"
+icon = "󰈡"
+color = "#9ece6a"
+
+[files."requirements.txt"]
+class = "document"
+icon = ""
+color = "#7aa2f7"
+
+[files."go.mod"]
+class = "config"
+icon = ""
+color = "#7dcfff"
+
+[files."go.sum"]
+class = "data"
+icon = ""
+color = "#9ece6a"
+
+[files."vite.config.ts"]
+class = "config"
+icon = ""
+color = "#bb9af7"
+
+[files."vite.config.js"]
+class = "config"
+icon = ""
+color = "#bb9af7"
+
+[files."vite.config.mjs"]
+class = "config"
+icon = ""
+color = "#bb9af7"
+
+[files."vite.config.mts"]
+class = "config"
+icon = ""
+color = "#bb9af7"
+
+[files."tailwind.config.ts"]
+class = "config"
+icon = "󱏿"
+color = "#73daca"
+
+[files."tailwind.config.js"]
+class = "config"
+icon = "󱏿"
+color = "#73daca"
+
+[files."tailwind.config.mjs"]
+class = "config"
+icon = "󱏿"
+color = "#73daca"
+
+[files."eslint.config.js"]
+class = "config"
+icon = "󰱺"
+color = "#bb9af7"
+
+[files."eslint.config.mjs"]
+class = "config"
+icon = "󰱺"
+color = "#bb9af7"
+
+[files."eslint.config.ts"]
+class = "config"
+icon = "󰱺"
+color = "#bb9af7"
+
+[files."prettier.config.js"]
+class = "config"
+icon = ""
+color = "#f5c2e7"
+
+[files."prettier.config.mjs"]
+class = "config"
+icon = ""
+color = "#f5c2e7"
+
+[files."prettier.config.ts"]
+class = "config"
+icon = ""
+color = "#f5c2e7"
+
+[files."postcss.config.js"]
+class = "config"
+icon = ""
+color = "#73daca"
+
+[files."postcss.config.cjs"]
+class = "config"
+icon = ""
+color = "#73daca"
+
+[files."jest.config.js"]
+class = "config"
+icon = "󰙨"
+color = "#e0af68"
+
+[files."jest.config.ts"]
+class = "config"
+icon = "󰙨"
+color = "#e0af68"
+
+[files."vitest.config.ts"]
+class = "config"
+icon = "󰙨"
+color = "#9ece6a"

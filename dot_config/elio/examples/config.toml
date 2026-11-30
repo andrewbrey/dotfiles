@@ -1,0 +1,229 @@
+# Copy to ~/.config/elio/config.toml to customize elio's behavior.
+
+# [ui]
+# show_top_bar = false
+# grid_zoom = 1    # starting zoom level for grid view: 0, 1, or 2 (clamped)
+# show_hidden = false  # show dotfiles and hidden files on startup (toggle with .)
+# folders_first = true  # false mixes folders and files in the browser and directory previews
+# default_sort = "name"  # initial browser sort: name, modified, or size (cycle with s)
+# date_format = "relative"  # relative or absolute timestamps for items
+# start_in_grid = false  # open in grid view on startup (toggle with v)
+
+# [preview]
+# tab_width = 4  # tab-stop width in columns for text/code previews (1–16, clamped)
+
+# Choose where new tabs start. Omit this setting to use the active directory.
+# Use `{ path = "..." }` or `{ command = "..." }`; `fallback` is optional and
+# uses the same forms. Paths support `~`; commands run in the active directory.
+#
+# [tabs]
+# new_tab_destination = { path = "~/Downloads" }
+# new_tab_destination = { command = "git rev-parse --show-toplevel", fallback = { path = "~" } }
+# new_tab_position = "end" # "end" adds new tabs at the end; "after_current" adds them after the active tab.
+# switch_tab_creates_missing = true # For example, if tabs 1 and 2 exist, switch_tab_4 creates tabs 3 and 4.
+# close_tab closes the active tab unless it is the last one. These options make it exit in that case:
+# close_last_tab = "quit"             # Exit like quit (cd on exit when shell integration is installed).
+# close_last_tab = "quit_without_cd"  # Exit like quit_without_cd.
+
+# Terminal used by elio's file chooser portal.
+# `elio portal enable` detects and sets this automatically when possible.
+# Supported values: kitty, ghostty, foot, footclient, wezterm, alacritty, rio,
+# konsole, gnome-terminal, xterm, lxterminal, contour.
+#
+# [portal]
+# terminal = "kitty"
+
+# Customize the Places pane. `entries` controls the pinned items in order;
+# `show_devices` keeps or hides the auto-detected Devices section.
+# Omit [places] entirely to keep the exact default sidebar.
+#
+# Built-in names: home, desktop, documents, downloads, pictures, music,
+# videos, root, trash
+# Use built-in ids like "downloads", not localized folder names like "Descargas".
+# Entries are deduped by resolved path: the first matching path wins.
+# Entry forms:
+# - "downloads"
+# - { builtin = "downloads", icon = "..." }
+# - { title = "Projects", path = "~/code", icon = "..." }
+# Any non-empty string works, but a single Nerd Font glyph usually looks best.
+#
+# [places]
+# show_devices = true
+# entries = [
+#   "home",
+#   "desktop",
+#   "documents",
+#   { builtin = "downloads", icon = "" },
+#   "pictures",
+#   "music",
+#   "videos",
+#   "root",
+#   { title = "Projects", path = "~/workspace", icon = "󰚝" },
+#   "trash",
+# ]
+#
+# Customize the Go To menu. `entries` controls the items in order.
+# Omit [goto] entirely to keep the default Go To menu.
+#
+# Built-in names: top, downloads, home, config, trash
+# Entry forms:
+# - "downloads"
+# - { builtin = "downloads", key = "D" }
+# - { title = "tmp", path = "/tmp", key = "T" }
+# - { title = "repo root", command = "git rev-parse --show-toplevel", key = "r" }
+#
+# Custom entries use either `path` or `command`. Commands run in the current
+# directory and must print an absolute destination path.
+#
+# Duplicate keys are skipped after the first matching entry.
+#
+# [goto]
+# entries = [
+#   "top",
+#   { builtin = "downloads", key = "D" },
+#   "home",
+#   "config",
+#   "trash",
+#   { title = "tmp", path = "/tmp", key = "T" },
+#   { title = "repo root", command = "git rev-parse --show-toplevel", key = "r" },
+# ]
+#
+# Override elio's open action without changing system defaults. Rules are
+# checked top-to-bottom; put specific extension rules before broad type rules.
+# If none match, elio uses the system opener. Omit platform to match every OS.
+#
+# Match by elio file type and/or extension. Supported types: folder, text, code,
+# config, document, image, audio, video, archive, font, data, file.
+# Without {path}, elio appends opened paths. Use {path} only when the app needs
+# the path inside an argument; then bulk opens run once per path.
+# Use terminal = true for terminal apps so elio suspends, waits, and restores.
+# For Windows paths with backslashes, prefer TOML literal strings.
+#
+# [open]
+# rules = [
+#   { ext = "md", command = "markdown-app", platform = "linux" },
+#   { type = ["text", "code", "config"], command = "$EDITOR", terminal = true },
+#   { ext = "pdf", command = "pdf-app", platform = ["linux", "bsd"] },
+#   { ext = "pdf", command = "open -a App", platform = "macos" },
+#   { ext = "pdf", command = "pdf-app.exe", platform = "windows" },
+#   # or: { ext = "pdf", command = 'C:\Program Files\App\app.exe', platform = "windows" },
+# ]
+#
+# Optional pane weights for the browser body. Values are relative: in
+# side-by-side layouts they control horizontal width, and when Preview stacks
+# below Files they control the Files / Preview vertical split.
+# Set a pane to 0 to hide it.
+#
+# If this table is omitted, elio keeps the built-in responsive layout:
+# - horizontal layout: Places prefers 20 cols, Files / Preview use a 54 / 46
+#   split of the remaining width
+# - tighter windows: Places can shrink to 18 cols before Preview stacks
+# - stacked layout: Files / Preview use a 54 / 46 split of the available height
+# - height-constrained windows: Preview drops out instead of stacking too early
+#
+# Custom layouts keep visible panes side by side whenever they can still meet
+# minimum usable widths. If Preview can no longer fit horizontally but there is
+# enough height, it stacks below Files using the configured Files / Preview
+# weights.
+#
+# [layout.panes]
+# places = 10
+# files = 45
+# preview = 45
+
+# Rebind browser action keys. Each value may be a single key, a list, or [].
+#
+# Keys may be one-character strings, named keys, or modifier bindings.
+# Supported named keys: "left", "right", "up", "down", "enter", "space",
+# "esc", "tab", "backtab", "shift+tab", "backspace", "delete", "del", "insert",
+# "ins", "pageup", "pagedown", "home", "end", "f1".."f12".
+# Named keys and modifiers are case-insensitive: "F2", "PageUp", "Ctrl+O".
+#
+# Examples: open_with = ["O", "w"], open = "ctrl+o", nav_right = "shift+right".
+# For shifted letters, use uppercase characters: "O", not "shift+o".
+#
+# Setting a key replaces that action's full default list, not just one entry.
+# Example: nav_down = "j" removes the default "down" arrow binding.
+#
+# Use [] to unbind an action.
+# Example: nav_right = [] frees "l" and "right".
+# Then open_or_enter = ["enter", "l", "right"] can use them.
+#
+# In chooser mode (--chooser-file), choose takes priority over normal actions
+# that use the same key.
+#
+# Reserved bare keys: ? + =
+# Reserved shortcuts: Ctrl+Plus/Minus
+# Omit any key to keep the built-in default shown in the comment.
+#
+# [keys]
+# nav_left             = ["h", "left"]
+# nav_down             = ["j", "down"]
+# nav_up               = ["k", "up"]
+# nav_right            = ["l", "right"]
+# quit                 = "q"
+# quit_without_cd      = "Q"
+# cancel               = "esc"  # Non-character keys only, to avoid conflicts with text inputs.
+# yank                 = "y"
+# cut                  = "x"
+# paste                = "p"
+# copy_to_clipboard    = "c"       # Open the Copy to clipboard menu.
+# copy_item            = "ctrl+c"  # Copy items to the system clipboard.
+# paste_item           = "ctrl+v"  # Paste items from the system clipboard.
+# extract_archive      = "e"
+# create_archive       = "C"
+# symlink_absolute     = "-"
+# symlink_relative     = "_"
+# trash                = ["d", "del"]
+# delete_permanently   = ["D", "shift+del"]
+# create               = "a"
+# rename               = ["r", "F2"]
+# rename_in_editor     = ["R", "shift+F2"]
+# restore_from_trash   = "r"
+# search_folders       = "f"
+# search_files         = "ctrl+f"
+# find_duplicates      = "alt+d"
+# zoxide               = "z"
+# shell                = "!"
+# open                 = "o"
+# open_with            = "O"
+# open_or_enter        = "enter"
+# choose               = "enter"  # confirm chooser selection
+# go_to                = "g"
+# filter_directory     = "/"
+# toggle_selection     = "space"
+# select_all           = "ctrl+a"
+# clear_selection      = "esc"
+# cycle_places_next    = "tab"
+# cycle_places_previous = "backtab"
+# new_tab              = "ctrl+t"
+# close_tab            = "ctrl+w"
+# cycle_tabs_next      = "ctrl+tab"
+# cycle_tabs_previous  = "ctrl+shift+tab"
+# switch_tab_1         = "ctrl+1"
+# switch_tab_2         = "ctrl+2"
+# switch_tab_3         = "ctrl+3"
+# switch_tab_4         = "ctrl+4"
+# switch_tab_5         = "ctrl+5"
+# switch_tab_6         = "ctrl+6"
+# switch_tab_7         = "ctrl+7"
+# switch_tab_8         = "ctrl+8"
+# switch_tab_9         = "ctrl+9"
+# switch_tab_10        = "ctrl+0"
+# go_parent            = "backspace"
+# page_up              = "pageup"
+# page_down            = "pagedown"
+# jump_first           = "home"
+# jump_last            = ["G", "end"]
+# history_back         = "alt+left"
+# history_forward      = "alt+right"
+# sort                 = "s"
+# toggle_view          = "v"
+# toggle_preview       = "V"
+# fullscreen_preview   = "P"
+# item_details         = ["alt+enter", "i"]
+# toggle_hidden        = "."
+# scroll_preview_up    = ["K", "shift+up"]
+# scroll_preview_down  = ["J", "shift+down"]
+# scroll_preview_left  = ["H", "shift+left"]
+# scroll_preview_right = ["L", "shift+right"]
