@@ -52,6 +52,7 @@ show_devices = false
 entries = [
   "home",
   { title = "code", path = "~/code", icon = "" },
+  { title = "Dropbox", path = "~/Dropbox", icon = "" },
   # "desktop",
   # "documents",
   { builtin = "downloads", icon = "" },
