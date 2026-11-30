@@ -41,6 +41,14 @@
     ): Spawn("$(~/.cargo/bin/mise which hex) dictation toggle"),
     (
         modifiers: [
+            Ctrl,
+            Shift
+        ],
+        key: "Tab",
+        description: Some("Toggle Hex Dictation"),
+    ): Spawn("$(~/.cargo/bin/mise which hex) dictation toggle"),
+    (
+        modifiers: [
             Alt,
         ],
         key: "F11",
