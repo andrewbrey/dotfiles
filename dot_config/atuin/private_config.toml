@@ -167,6 +167,7 @@ history_filter = [
   "^ytmp3( |$)",
   "^zgup$",
   "^(claude|gemini|codex|pi|agy|csw)",
+  "^(e|elio|yazi)$"
 ]
 
 ## prevent commands run with cwd matching any of these regexes from being written

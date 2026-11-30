@@ -319,79 +319,18 @@ function vercel_wrapper() {
 	$bin --global-config="${HOME}/.config/vercel/" --token="${VERCEL_TOKEN}" ${@:2}
 }
 
-function use_aws() {
-	local dotfilesBase="$(chezmoi source-path)"
+# function use_aws() {
+# 	local dotfilesBase="$(chezmoi source-path)"
 
-	if [[ -n "${DOTFILES_SRC_PATH_OVERRIDE}" ]]; then
-		dotfilesBase="${DOTFILES_SRC_PATH_OVERRIDE}"
-	fi
+# 	if [[ -n "${DOTFILES_SRC_PATH_OVERRIDE}" ]]; then
+# 		dotfilesBase="${DOTFILES_SRC_PATH_OVERRIDE}"
+# 	fi
 
-	local script="${dotfilesBase}/script/lib/tools/awscli/pick-profile.ts"
-	local choice="$(deno run --allow-env --allow-read --allow-run ${script})"
+# 	local script="${dotfilesBase}/script/lib/tools/awscli/pick-profile.ts"
+# 	local choice="$(deno run --allow-env --allow-read --allow-run ${script})"
 
-	[[ -n "${choice}" ]] && export AWS_PROFILE="${choice}"
-}
-
-# @see https://hub.docker.com/r/amazon/aws-cli
-function aws_wrapper() {
-	[ -d "~/.aws" ] && echo 'unexpected aws config directory found' && return 1
-
-	local version=2.13.9
-	local configDir="{{ .standard_dirs.dot_dots_apps  }}/awscli/.aws"
-
-	case ${@:1} in
-	*--version*)
-		docker run --rm -it -v "${configDir}":/root/.aws "amazon/aws-cli:${version}" --version
-		;;
-
-	*--profile* | *help*)
-		docker run --rm -it -v "${configDir}":/root/.aws "amazon/aws-cli:${version}" ${@:1}
-		;;
-
-	*)
-		[ -z "${AWS_PROFILE}" ] && echo 'specify a profile with --profile or $AWS_PROFILE (default not allowed, try use_aws)' && return 1
-		[ "default" = "${AWS_PROFILE}" ] && echo 'specify a profile with --profile or $AWS_PROFILE (default not allowed, try use_aws)' && return 1
-
-		docker run --rm -it -e AWS_PROFILE="${AWS_PROFILE}" -v "${configDir}":/root/.aws "amazon/aws-cli:${version}" ${@:1}
-		;;
-	esac
-}
-
-# make vscode translucent
-function glasscode() {
-	command -v wmctrl >/dev/null 2>&1 || {
-		echo 'wmctrl is required, install it with `pam install peer-tools`'
-		return 1
-	}
-
-	command -v xprop >/dev/null 2>&1 || {
-		echo 'xprop is required, install it with `sudo apt install x11-utils`'
-		return 1
-	}
-
-	local opacity=$((${1:-97}))
-
-	for W in $(wmctrl -l | grep "Visual Studio Code" | grep -v grep | cut -d' ' -f1); do
-		xprop -id $W -format _NET_WM_WINDOW_OPACITY 32c -set _NET_WM_WINDOW_OPACITY $(printf 0x%x $((0xffffffff * $opacity / 100)))
-	done
-}
-
-# "before window recording", choose a window, move it to the top left of the screen, and make it 1920x1080
-function prewinrec() {
-	command -v wmctrl >/dev/null 2>&1 || {
-		echo 'wmctrl is required, install it with `pam install peer-tools`'
-		return 1
-	}
-
-	command -v gum >/dev/null 2>&1 || {
-		echo 'gum is required, install it with `pam install gum`'
-		return 1
-	}
-
-	local target=$(wmctrl -l | gum choose | cut -d' ' -f5-)
-
-	wmctrl -r "${target}" -e 0,0,0,1920,1080
-}
+# 	[[ -n "${choice}" ]] && export AWS_PROFILE="${choice}"
+# }
 
 # create a temporary "clean slate" vscode workspace
 function tempcode() {
