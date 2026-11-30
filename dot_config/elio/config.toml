@@ -51,7 +51,7 @@ tab_width = 2  # tab-stop width in columns for text/code previews (1–16, clamp
 show_devices = false
 entries = [
   "home",
-  { title = "sw", path = "~/code/sw", icon = "" },
+  { title = "code", path = "~/code", icon = "" },
   # "desktop",
   # "documents",
   { builtin = "downloads", icon = "" },
@@ -80,6 +80,7 @@ entries = [
 [goto]
 entries = [
   "home",
+  { title = "work", command = "zsh -c 'echo ${WORK_REPO:-~}'", key = "w" },
   # "top",
   "downloads",
   "config",
