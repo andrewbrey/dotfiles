@@ -131,3 +131,6 @@ max-history = 2
 focus-gained = true
 periodic.enable = true
 periodic.interval = 5000
+
+[editor.diff]
+open-changed-files-in-diff = false
