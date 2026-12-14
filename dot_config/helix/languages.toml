@@ -76,3 +76,7 @@ language-servers = ["jsonls"]
 [[language]]
 name = "jsonc"
 language-servers = ["jsonls"]
+
+[[language]]
+name = "bash"
+language-servers = []
